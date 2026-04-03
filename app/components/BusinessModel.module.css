@@ -1,0 +1,140 @@
+.section {
+  background: var(--bg-surface);
+}
+
+.accent {
+  background: linear-gradient(135deg, var(--green-glow), var(--cyan));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.card {
+  padding: var(--space-lg);
+  border-radius: var(--radius-lg);
+  background: var(--bg-glass);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--border-dim);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.7s var(--ease-out);
+}
+
+.visible .card {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+.card_green:hover {
+  border-color: rgba(0, 255, 136, 0.25);
+  box-shadow: var(--glow-green);
+}
+
+.card_cyan:hover {
+  border-color: rgba(0, 229, 204, 0.2);
+  box-shadow: var(--glow-cyan);
+}
+
+.card_amber:hover {
+  border-color: rgba(245, 166, 35, 0.2);
+  box-shadow: var(--glow-amber);
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.cardEmoji {
+  font-size: 1.5rem;
+}
+
+.cardSegment {
+  font-size: 0.65rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  padding: 4px 12px;
+  border-radius: var(--radius-full);
+  background: rgba(0, 255, 136, 0.06);
+  border: 1px solid rgba(0, 255, 136, 0.1);
+  color: var(--green-glow);
+  font-weight: 700;
+}
+
+.card_cyan .cardSegment {
+  background: rgba(0, 229, 204, 0.06);
+  border-color: rgba(0, 229, 204, 0.1);
+  color: var(--cyan);
+}
+
+.card_amber .cardSegment {
+  background: rgba(245, 166, 35, 0.06);
+  border-color: rgba(245, 166, 35, 0.1);
+  color: var(--amber);
+}
+
+.cardTitle {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.cardRow {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border-dim);
+}
+
+.cardRow:last-of-type {
+  border-bottom: none;
+}
+
+.cardLabel {
+  font-size: 0.58rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+  font-weight: 700;
+}
+
+.cardValue {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.cardAngle {
+  margin-top: auto;
+  padding-top: var(--space-sm);
+  border-top: 1px solid var(--border-dim);
+}
+
+.cardAngleText {
+  font-size: 0.82rem;
+  line-height: 1.55;
+  color: var(--text-tertiary);
+  font-style: italic;
+}
+
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

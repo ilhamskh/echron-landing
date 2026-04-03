@@ -1,0 +1,138 @@
+.section {
+  background: var(--bg-deep);
+}
+
+.accent {
+  background: linear-gradient(135deg, var(--amber), #ff8a50);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.tiers {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-bottom: var(--space-2xl);
+}
+
+.tierCard {
+  padding: var(--space-xl) var(--space-lg);
+  border-radius: var(--radius-lg);
+  background: var(--bg-glass);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--border-dim);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.7s var(--ease-out);
+}
+
+.visible .tierCard {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.tierCard:hover {
+  transform: translateY(-4px);
+}
+
+.tier_green {
+  border-color: rgba(0, 255, 136, 0.15);
+}
+
+.tier_green:hover {
+  box-shadow: var(--glow-green);
+  border-color: rgba(0, 255, 136, 0.3);
+}
+
+.tier_cyan {
+  border-color: rgba(0, 229, 204, 0.12);
+}
+
+.tier_cyan:hover {
+  box-shadow: var(--glow-cyan);
+  border-color: rgba(0, 229, 204, 0.25);
+}
+
+.tier_amber {
+  border-color: rgba(245, 166, 35, 0.12);
+}
+
+.tier_amber:hover {
+  box-shadow: var(--glow-amber);
+  border-color: rgba(245, 166, 35, 0.25);
+}
+
+.tierLabel {
+  font-size: 0.7rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+  font-weight: 700;
+}
+
+.tierValue {
+  margin: 8px 0;
+}
+
+.tierDesc {
+  font-size: 0.88rem;
+  line-height: 1.55;
+  color: var(--text-secondary);
+  max-width: 280px;
+}
+
+/* Adjacent */
+.adjacent {
+  text-align: center;
+  opacity: 0;
+  transition: all 0.7s var(--ease-out) 0.4s;
+}
+
+.visible .adjacent {
+  opacity: 1;
+}
+
+.adjacentTitle {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-tertiary);
+  margin-bottom: var(--space-md);
+  letter-spacing: 0.02em;
+}
+
+.adjacentGrid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.adjacentPill {
+  padding: 8px 18px;
+  border-radius: var(--radius-full);
+  background: rgba(0, 229, 204, 0.04);
+  border: 1px solid rgba(0, 229, 204, 0.1);
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  transition: all var(--duration-fast) var(--ease-out);
+}
+
+.adjacentPill:hover {
+  border-color: var(--cyan);
+  color: var(--cyan);
+  background: rgba(0, 229, 204, 0.08);
+}
+
+@media (max-width: 768px) {
+  .tiers {
+    grid-template-columns: 1fr;
+  }
+}
