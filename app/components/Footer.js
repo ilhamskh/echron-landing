@@ -37,13 +37,10 @@ export default function Footer() {
 
           <div className={styles.contact}>
             <h4 className={styles.linksTitle}>Contact</h4>
-            <a href="mailto:hello@echron.io" className={styles.link}>
-              hello@echron.io
+            <a href="mailto:info@kyocoda.com" className={styles.link}>
+              info@kyocoda.com
             </a>
-            <a href="mailto:invest@echron.io" className={styles.link}>
-              invest@echron.io
-            </a>
-            <a href="#" className={styles.link}>
+            <a href="https://linkedin.com/company/kyocoda" target="_blank" rel="noopener noreferrer" className={styles.link}>
               LinkedIn
             </a>
             <p className={styles.location}>Baku, Azerbaijan</p>
