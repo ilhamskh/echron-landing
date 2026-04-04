@@ -8,6 +8,7 @@ import Market from "./components/Market";
 import BusinessModel from "./components/BusinessModel";
 import Traction from "./components/Traction";
 import Technology from "./components/Technology";
+import Team from "./components/Team";
 import FinalCTA from "./components/FinalCTA";
 import Footer from "./components/Footer";
 
@@ -33,6 +34,8 @@ export default function Home() {
         <Traction />
         <hr className="section-divider" />
         <Technology />
+        <hr className="section-divider" />
+        <Team />
         <hr className="section-divider" />
         <FinalCTA />
       </main>

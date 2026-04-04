@@ -30,14 +30,11 @@ export default function FinalCTA() {
           </p>
 
           <div className={styles.ctas}>
-            <a href="mailto:invest@echron.io" className="btn-primary" id="cta-investor">
+            <a href="mailto:ilham.suleymanov@kyocoda.com" className="btn-primary" id="cta-investor">
               Book an Investor Call
               <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
                 <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
               </svg>
-            </a>
-            <a href="mailto:pilot@echron.io" className="btn-secondary" id="cta-pilot">
-              Request Pilot Access
             </a>
           </div>
 

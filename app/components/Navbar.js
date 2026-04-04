@@ -9,6 +9,7 @@ const NAV_LINKS = [
   { label: "Market", href: "#market" },
   { label: "Business Model", href: "#business-model" },
   { label: "Traction", href: "#traction" },
+  { label: "Team", href: "#team" },
   { label: "Contact", href: "#contact" },
 ];
 
@@ -41,8 +42,8 @@ export default function Navbar() {
               {link.label}
             </a>
           ))}
-          <a href="#contact" className="btn-primary" style={{ padding: "10px 24px", fontSize: "0.85rem" }}>
-            Request Pilot
+          <a href="mailto:ilham.suleymanov@kyocoda.com" className="btn-primary" style={{ padding: "10px 24px", fontSize: "0.85rem" }}>
+            Book Investor Call
           </a>
         </div>
 

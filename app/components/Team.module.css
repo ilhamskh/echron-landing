@@ -1,0 +1,160 @@
+.section {
+  background: var(--bg-deep);
+}
+
+.accent {
+  background: linear-gradient(135deg, var(--green-glow), var(--cyan));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 28px;
+}
+
+/* Card */
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: var(--space-xl) var(--space-md) var(--space-lg);
+  border-radius: var(--radius-lg);
+  background: var(--bg-glass);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--border-dim);
+  transition: all 0.5s var(--ease-out);
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+.visible .card {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card_green:hover {
+  border-color: rgba(0, 255, 136, 0.22);
+  box-shadow: 0 8px 40px rgba(0, 255, 136, 0.07), var(--glow-green);
+}
+
+.card_cyan:hover {
+  border-color: rgba(0, 229, 204, 0.22);
+  box-shadow: 0 8px 40px rgba(0, 229, 204, 0.07), var(--glow-cyan);
+}
+
+.card_amber:hover {
+  border-color: rgba(245, 166, 35, 0.22);
+  box-shadow: 0 8px 40px rgba(245, 166, 35, 0.07), var(--glow-amber);
+}
+
+/* Photo */
+.photoWrap {
+  position: relative;
+  width: 140px;
+  height: 140px;
+  margin-bottom: var(--space-md);
+  border-radius: 50%;
+}
+
+.photoRing {
+  position: absolute;
+  inset: -4px;
+  border-radius: 50%;
+  border: 2px solid var(--border-dim);
+  transition: all 0.5s var(--ease-out);
+  z-index: 0;
+}
+
+.card_green:hover .photoRing {
+  border-color: rgba(0, 255, 136, 0.35);
+  box-shadow: 0 0 24px rgba(0, 255, 136, 0.15);
+}
+
+.card_cyan:hover .photoRing {
+  border-color: rgba(0, 229, 204, 0.35);
+  box-shadow: 0 0 24px rgba(0, 229, 204, 0.15);
+}
+
+.card_amber:hover .photoRing {
+  border-color: rgba(245, 166, 35, 0.35);
+  box-shadow: 0 0 24px rgba(245, 166, 35, 0.15);
+}
+
+.photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  position: relative;
+  z-index: 1;
+  filter: grayscale(30%) brightness(0.92);
+  transition: filter 0.5s var(--ease-out);
+}
+
+.card:hover .photo {
+  filter: grayscale(0%) brightness(1);
+}
+
+/* Text */
+.name {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.role {
+  display: block;
+  font-size: 0.6rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 4px 14px;
+  border-radius: var(--radius-full);
+  background: rgba(0, 255, 136, 0.06);
+  border: 1px solid rgba(0, 255, 136, 0.1);
+  color: var(--green-glow);
+  font-weight: 700;
+  margin-bottom: var(--space-sm);
+}
+
+.card_cyan .role {
+  background: rgba(0, 229, 204, 0.06);
+  border-color: rgba(0, 229, 204, 0.1);
+  color: var(--cyan);
+}
+
+.card_amber .role {
+  background: rgba(245, 166, 35, 0.06);
+  border-color: rgba(245, 166, 35, 0.1);
+  color: var(--amber);
+}
+
+.tagline {
+  font-size: 0.84rem;
+  line-height: 1.55;
+  color: var(--text-tertiary);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 540px) {
+  .grid {
+    grid-template-columns: 1fr;
+    max-width: 360px;
+    margin: 0 auto;
+  }
+}
